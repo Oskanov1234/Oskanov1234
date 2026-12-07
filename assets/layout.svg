@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="205" viewBox="0 0 1000 205">
+<title>Вёрстка</title>
+<defs>
+ <clipPath id="crop"><rect width="1000" height="205" rx="14"/></clipPath>
+ <pattern id="screen" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".65" fill="#b1d6f5" opacity=".28"/></pattern>
+ <linearGradient id="sky" x2="0%" y2="100%"><stop stop-color="#121827"/><stop offset="1" stop-color="#563452"/></linearGradient>
+ <linearGradient id="paper" x2="0%" y2="100%"><stop stop-color="#ffefe2"/><stop offset="1" stop-color="#b1d6f5"/></linearGradient>
+ <style>@media(prefers-reduced-motion:reduce){.fx{display:none}}</style>
+</defs>
+<g clip-path="url(#crop)">
+ <path d="M0 0h1000v205H0z" fill="#101623"/>
+ 
+<path d="M570 0h430v205H500z" fill="#1e2b3c"/><path d="M570 0h430v205H500z" fill="url(#screen)"/>
+<rect x="610" y="39" width="280" height="122" rx="6" fill="#131b2b" stroke="#8da8c7" stroke-width="2"/>
+<path d="M610 61h280m-245 16h67m-67 13h143m-143 13h100" fill="none" stroke="#a2c6e8" stroke-width="3"/>
+<path d="M645 116h59v26h-59zm67 0h59v26h-59zm67 0h59v26h-59z" fill="#334a65"/>
+<g transform="translate(825 66)">
+<rect width="65" height="113" rx="6" fill="#152233" stroke="#a2c6e8" stroke-width="2"/>
+<path d="M11 22h42m-42 10h34m-34 13h42m-42 17h42m-42 17h42" stroke="#83a6cb" stroke-width="3"/>
+<path class="fx" d="M10 44h45v4H10z" fill="#c6e6ff"><animateTransform attributeName="transform" type="translate" values="0 0;0 17;0 34;0 0" calcMode="discrete" dur="4s" repeatCount="indefinite"/></path></g>
+<path class="fx" d="M636 29h147" stroke="#bad8f8" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-42" dur="3s" repeatCount="indefinite"/></path>
+ <rect x="14" y="14" width="972" height="177" rx="8" fill="none" stroke="#e9d8e6" stroke-opacity=".27"/>
+ <text x="55" y="69" fill="#b1d6f5" font-size="16" letter-spacing="3" font-family="monospace">02  /  WORKFLOW</text>
+ <text x="52" y="116" fill="#fff0eb" font-size="54" font-family="system-ui,sans-serif" font-weight="800" letter-spacing="-2">Вёрстка</text>
+ <text x="56" y="151" fill="#e9d8e6" font-size="20" font-family="system-ui,sans-serif">От структуры до мобильного экрана</text>
+</g>
+</svg>
